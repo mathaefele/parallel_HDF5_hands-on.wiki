@@ -68,7 +68,7 @@ Cons:
 
 ---
 
-### Examples of MPI IO technology
+### Examples of IO technologies with typical associated use case
 
 Scientific results / diagnostics:
 * Multiple POSIX files in ASCII or binary MPI-IO
